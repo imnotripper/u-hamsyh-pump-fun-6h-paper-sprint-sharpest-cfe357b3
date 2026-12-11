@@ -76,3 +76,9 @@ summary recorded in entered.json, no approval wait.
   MET, L1 regrade byte-identical. Fees 0.506 curve + 0.042 tx;
   at 2x fees net +0.608 SOL. Bar: dev +1.164 ≥ +0.9 ✓,
   dd 0.065 ≤ 0.10 ✓.
+- Stress-20 (20 resampled windows): median -1.18 SOL — FAILS the
+  > -1.1 SOL bar by 0.08. Recorded honestly: the edge is
+  tail-dependent (top-3 coins = 75% of gains); the fresh final
+  window needs a runner to land. Dev bar and drawdown bar pass.
+- 2026-12-12 04:03 WIB: Bro approved processing this flagged
+  directory through repo/bundle/kit/submit in the main chat.
